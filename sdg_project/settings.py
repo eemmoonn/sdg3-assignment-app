@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-@4o%qy9+_3@w^q@g%rel&7p-cj6$jl_7-7oxs34g(dy-kgv!1y
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['sdg3-health-portal.onrender.com', '127.0.0.1', 'localhost']
 
 
 # Application definition
